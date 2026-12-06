@@ -1,0 +1,12 @@
+/* Localizable strings for Spread */ 
+
+"Info Panel..." = "À propos...";
+"Help..." = "Aide...";
+"Info" = "Informations";
+"Sheets" = "Feuilles";
+"New..." = "Nouvelle";
+"Open..." = "Ouvrir...";
+"Save" = "Enregistrer";
+"Close" = "Fermer";
+"Built-in Help"  = "Aide intégrée";
+"Quit" = "Quitter";

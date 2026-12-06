@@ -1,0 +1,23 @@
+<gsmarkup>
+  <objects>
+    <menu type="main">
+      <menuItem title="Spread">
+        <menu title="Spread" type="apple">
+          <menuItem title="Sheets">
+            <menu title="Sheets" type="apple">
+          		<menuItem title="Open..." keyEquivalent="" action="showSheet:" />
+          		<menuItem title="Save..." keyEquivalent="" action="saveSheet:" />
+          		<menuItem title="Close..." keyEquivalent="" action="closeSheet:" />
+          		 <menuItem title="Built-in Help" keyEquivalent="h" action="showBuiltInHelp:" />
+          	</menu>	
+          <menuItem title="Quit" keyEquivalent="q" action="terminate:" />
+        </menu>
+      </menuItem>
+      <menuItem title="Info">
+        <menu title="Info" type="apple">
+          <menuItem title="Info Panel..." keyEquivalent="" action="orderFrontStandardInfoPanel:" />
+        </menu>
+      </menuItem>
+    </menu>
+  </objects>
+</gsmarkup>

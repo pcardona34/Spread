@@ -1,0 +1,26 @@
+{
+    ApplicationDescription = "Frontend for sc SpreadSheet";
+    ApplicationName = Spread;
+    ApplicationRelease = "0.1";
+    Authors = (
+	"Patrick CARDONA"
+    );
+    Copyright = "Copyright (C) 2026 - Agnostep Applications";
+    CopyrightDescription = "Released under MIT License";
+    FullVersionID = "0.1";
+    NSExecutable = Spread;
+    NSIcon = "Spread.tiff";
+    NSMainNibFile = ;
+    NSPrincipalClass = NSApplication;
+    NSRole = Application;
+    
+    NSTypes = (
+	 {
+     NSHumanReadableName = "Spreadsheet";
+	  NSFileType = "sc";
+     NSIcon = "FileIcon_Sheet.tiff";
+	  NSUnixExtensions = ( "sc" );
+	 }
+ 	);
+	
+}
