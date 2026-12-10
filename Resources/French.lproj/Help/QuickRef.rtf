@@ -1,0 +1,414 @@
+{\rtf1\ansi\ansicpg1252\cocoartf102{\fonttbl\f0\fnil DejaVu Sans;}
+{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red88\green151\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc\f0\fs24 \par
+\fs32\b Sommaire\cf0\fs24\b0 \par
+\pard\ql\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\ql  \par
+\tab Bascule des Options\par
+\tab \cf1 D\'E9finir les\cf0  Options\par
+\tab \cf0\cf1 Commandes de d\'E9placement du Curseur\cf0 \par
+\tab \cf0\cf1 Saisie dans une cellule\cf0  \cf0\cf1 et commandes d\rquote \'E9dition\cf0 \par
+\tab \cf0\cf1 \'C9dition en ligne\cf0 \par
+\tab \cf0\cf1 C\cf0 ommand\cf0\cf1 e\cf0 s\cf0\cf1  sur les fichiers\cf0 \par
+\tab \cf0\cf1 C\cf0 ommand\cf0\cf1 e\cf0 s sur les \cf0\cf1 Lignes et les Colonnes\cf0 \par
+\tab \cf0\cf1 Commandes sur les s\'E9ries\cf0 \par
+\tab \cf0\cf1 C\cf0 ommand\cf0\cf1 e\cf0 s\cf0\cf1  diverses\cf0 \par
+\tab \cf0\cf1 Noms de \cf0 Variable\cf0\cf1  / \cf0 Expressions\par
+\tab \cf0\cf1 Fonctions sur les s\'E9ries\cf0 \par
+\tab \cf0\cf1 Fo\cf0 nctions\cf0\cf1  num\'E9riques\cf0 \par
+\tab \cf0\cf1 Fo\cf0 nctions\cf0\cf1  sur les chaines\cf0 \par
+\tab \cf0\cf1 Fo\cf0 nctions\cf0\cf1  financi\'E8res\cf0 \par
+\tab \cf0\cf1 Fonctions sur les heures et les dates\cf0 \par
+\par
+ \par
+\cf0\cf2\fs32\b Bascule des Options\cf0\fs24\b0 \par
+ \par
+     \cf0\cf3 ^To\cf0   Bascule les options. Bascule une option indiqu\'E9e par o.\par
+          \cf0\cf3 a\cf0     Recalcule automatiquement ou bien avec les commandes "@\rquote \rquote .\par
+         \cf0\cf3  o\cf0     Optimise les expressions lors de la saisie si active.\par
+          \cf0\cf3 c\cf0     Active/d\'E9sactive la mise en \'E9vidence de la cellule courante.\par
+          \cf0\cf3 e\cf0     Active/d\'E9sactive l\rquote ex\'E9cution d\rquote une fonction externe.\par
+         \cf0\cf3  l\cf0      Active/d\'E9sactive l\rquote \'E9tiquetage automatique des cellules d\'E9finies.\par
+          \cf0\cf3 n\cf0     Si active, une valeur num\'E9rique est un chiffre.\par
+          \cf0\cf3 t\cf0     Active/d\'E9sactive l\rquote affichage de la ligne sup\'E9rieure.\par
+          \cf0\cf3 x\cf0     Chiffre/D\'E9chiffre le tableau et sa version imprimable (Non disponible).\par
+          \cf0\cf3 $\cf0     Dollar en pr\'E9fixe. Si active, toutes les constantes num\'E9riques \par
+               (pas les expressions) saisies sont multipli\'E9es par 0.01.\par
+         \cf0\cf3  r\cf0     Action Entr\'E9e.  Bascule entre aucune action, d\'E9placement vers le bas \par
+\tab \tab    apr\'E8s une saisie et d\'E9placement \'E0 droite apr\'E8s une saisie.\par
+         \cf0\cf3  z\cf0     D\'E9finit l\rquote action Entr\'E9e comme limit\'E9e \'E0 la ligne et \'E0 la colonne\par
+       \tab   courante (pour r && z voir aussi: \i set rowlimit=n, collimit=n\i0 )\par
+\par
+\par
+\cf0\cf2\fs32\b D\'E9finir les Options\cf0\fs24\b0 \par
+ \par
+     \cf0\cf3 S\cf0   D\'E9finit les options.  Ces options comprennent:\par
+          autocalc      \tab Recalcul automatique.\par
+          byrows        \tab Recalcule selon l\rquote ordre des lignes. (Option par d\'E9faut)\par
+          bycols         \tab Recalcule selon l\rquote ordre des colonnes.\par
+          optimize      \tab Optimise les expressions lors de la saisie entry. \par
+\tab \tab \tab \tab \tab (Option inactive par d\'E9faut)\par
+          iterations=n  \tab D\'E9finit le nombre autoris\'E9 des it\'E9rations. (10 par d\'E9faut)\par
+          tblstyle=xx   \tab D\'E9finit le style  de sortie "T" en:\par
+                        \tab \tab 0 (aucun), tex, latex, slatex, ou tbl.\par
+          rndtoeven     \tab Arrondit *.5 vers le nombre entier le plus proche \par
+\tab \tab \tab \tab \tab au lieu du nombre entier sup\'E9rieur selon l\rquote usage.\par
+          rowlimit=n    \tab D\'E9finit la limite de lignes m\'E9moris\'E9es pour l\rquote action Entr\'E9e.\par
+          collimit=n    \tab D\'E9finit la limite de colonnes m\'E9moris\'E9es pour l\rquote action Entr\'E9e.\par
+                        \tab \tab (\i rowlimit\i0  et \i collimit\i0  peuvent toutes les deux \'EAtre \par
+\tab \tab \tab \tab \tab d\'E9finies par \i ^Tz\i0 )\par
+ \par
+\par
+\cf0\cf2\fs32\b Commandes de d\'E9placement du Curseur\cf0\fs24\b0 \par
+ \par
+\par
+     ^N ^P      \tab Bas, haut\par
+     j k l h    \tab \tab Bas, haut, droite, gauche\par
+     \tab \tab \tab \tab ou Touches de direction (si le terminal et \i termcap\i0  les supportent)\par
+     ^Ed        \tab \tab Se d\'E9placer en fin de s\'E9rie.  Faites suivre ^E par une \par
+\tab \tab \tab \tab indication de direction comme ^P or j.\par
+      J K L H   \tab \tab Bas, haut, droite, gauche par saut de 1/2 pages \par
+\tab \tab \tab \tab (ou \rquote \i pagesize\i0 \rquote  lignes)\par
+     SPACE      \tab Suivant\par
+     ^H         \tab \tab Pr\'E9c\'E9dent\par
+     TAB        \tab \tab Suivant, autrement d\'E9bute/termine une s\'E9rie\par
+     ^          \tab \tab Vers la ligne 0 de la colonne courante.\par
+     #          \tab \tab Descend jusqu\rquote \'E0 la derni\'E8re ligne valide de la colonne courante.\par
+     0          \tab \tab Se d\'E9place vers la colonne A.  Pr\'E9fixer avec ^U en mode \par
+\tab \tab \tab \tab num\'E9rique.\par
+     $          \tab \tab Se d\'E9place vers la derni\'E8re colonne valide de la ligne courante.\par
+     b          \tab \tab Pr\'E9c\'E9dente cellule valide \'E0 gauche, puis vers le haut.\par
+     w          \tab \tab Cellule valide suivante, \'E0 droite, puis vers le bas.\par
+     g          \tab \tab Se d\'E9placer vers une cellule. Indiquer nom de cellule, nom de s\'E9rie,\par
+\tab \tab \tab \tab chaine entre guillemets, nombre, \'E9tiquette d\rquote erreur, ou "invalide"\par
+\tab \tab \tab \tab pour indiquer la destination.\par
+     \lquote  \rquote         \tab \tab Se d\'E9placer vers une cellule marqu\'E9e (voir l\rquote \'E9cran d\rquote aide des \par
+\tab \tab \tab \tab expressions pour approfondir).\par
+\par
+\par
+\cf0\cf2\fs32\b Saisie dans une cellule et commandes d\rquote \'E9dition\cf0\fs24\b0 \par
+ \par
+     =    \tab \tab Saisir un nombre ou une expression.\par
+     <    \tab \tab Saisir une chaine ou une expression justifi\'E9e \'E0 gauche.\par
+     \\\\    \tab \tab Saisir une \'E9tiquette centr\'E9e.\par
+     >    \tab \tab Saisir une chaine ou une expression justifi\'E9e \'E0 droite.\par
+     e    \tab \tab Editer la valeur num\'E9rique de la cellule courante.\par
+     E    \tab \tab Editer la  partie textuelle de la cellule courante.\par
+     F    \tab \tab Assigner un format \'E0 la valeur num\'E9rique de la cellule courante.\par
+     x    \tab \tab Effacer le contenu de la cellule courante.\par
+     m    \tab \tab Suivi par n\rquote importe quelle lettre minuscule, marque la cellule\par
+\tab \tab \tab courante avec cette lettre.\par
+     c    \tab \tab Recopie le contenu d\rquote une cellule marqu\'E9e dans la cellule courante.\par
+     +    \tab \tab Incr\'E9mente la partie num\'E9rique.\par
+     -    \tab \tab D\'E9cr\'E9mente lapartie num\'E9rique.\par
+  Entr\'E9e  \tab Entre en mode insertion si la ligne de saisie est vide (ESC pour \'E9diter)\par
+ \par
+    En mode num\'E9rique,  avec un nombre d\'E9cimal, "+", "-", et "." d\'E9butent un\par
+    nouveau nombre constant ou une nouvelle expression.\par
+ \par
+\par
+\cf0\cf2\fs32\b \'C9dition en ligne\cf0\fs24\b0 \par
+ \par
+     En appuyant sur la touche ESC pendant la saisie de n\rquote importe quelle \par
+\tab commande dans la ligne sup\'E9rieure, cela d\'E9marre un \'E9diteur int\'E9gr\'E9\par
+     dans le style de \i vi\i0 .  Commandes disponibles: \par
+ \par
+     ESC q        \tab Ignore la commande en cours.\par
+     h l          \tab \tab D\'E9place le curseur en avant, en arri\'E8re.\par
+     0 $          \tab D\'E9place le curseur en d\'E9but, en fin de ligne.\par
+     b w         \tab \tab D\'E9place le curseur d\rquote un mot en avant, en arri\'E8re.\par
+     e            \tab \tab D\'E9place le curseur vers la fin du prochain mot.\par
+     f\i c\i0            \tab \tab D\'E9place le curseur vers le caract\'E8re \i c\i0 .\par
+     t\i c\i0            \tab \tab D\'E9place le curseur vers le caract\'E8re qui pr\'E9c\'E8de c.\par
+     i a         \tab \tab Entre en mode insertion devant/apr\'E8s le curseur.\par
+     I A          \tab \tab Se d\'E9place vers la colonne 0/la fin de ligne et \par
+\tab \tab \tab \tab bascule en mode insertion.\par
+     x X          \tab Supprime de caract\'E8re sous/avant le curseur.\par
+     r\i c\i0            \tab \tab Remplace the caract\'E8re sous le curseur par \i c\i0 .\par
+     cm dm        \tab Change/Supprime - m = b,e,f,h,l,t ou w.\par
+     R           \tab \tab Bascule en mode o\'F9 la saisie remplace (refrappe).\par
+     s            \tab \tab Supprime le caract\'E8re sous le curseur et bascule en mode\par
+\tab \tab \tab \tab insertion.\par
+     + j - k / ?  \tab Mode recherche vers l\rquote avant, en arri\'E8re, dans l\rquote historique de \par
+\tab \tab \tab \tab recherche.\par
+     n N          \tab R\'E9p\'E8te la derni\'E8re recherche (N = direction oppos\'E9e).\par
+     . u          \tab \tab R\'E9p\'E8te/annule la derni\'E8re commande.\par
+     ^V           \tab Entre en mode navigation.  Un autre \i ^V\i0  saisit l\rquote adresse de \par
+\tab \tab \tab \tab la cellule courante.\par
+     ^W           \tab Affiche dans la ligne de commande l\rquote expression de la cellule\par
+\tab \tab \tab \tab courante.\par
+     ^A           \tab Affiche, dans la ligne de commande, la valeur num\'E9rique de \par
+\tab \tab \tab \tab la cellule courante.\par
+\par
+\par
+\par
+\cf0\cf2\fs32\b Commandes sur les fichiers\cf0\fs24\b0 \par
+ \par
+     G    \tab Charge un tableau depuis un fichier. \par
+     M    \tab Fusionne un fichier dans le tableau courant.\par
+     P    \tab Enregistre le tableau courant dans un fichier.\par
+     W    \tab Ecrit le listing du tableau courant dans un fichier\par
+\tab \tab conform\'E9ment \'E0 son apparence \'E0 l\rquote \'E9cran.\par
+     T    \tab Ecrit le listing du tableau courant dans un fichier, \par
+\tab \tab mais en y ajoutant des d\'E9limiteurs entre chaque paire de\par
+\tab \tab champs.\par
+          \tab Optionnellement, des accolades avec des contr\'F4les de fin\par
+\tab \tab de ligne pour les formats "tbl", "LaTeX", "SLaTex" ou  "TeX".\par
+ \par
+     "| program" \par
+\tab \tab pour un nom de fichier fournira l\rquote entr\'E9e d\rquote une commande\par
+\tab \tab externe pour pour \i Put\i0 , \i Write\i0  et \i Table\i0 .  Si un nom de cellule \par
+\tab \tab est utilis\'E9 en guide de nom de fichier, la partie chaine\par
+\tab \tab de cette cellule sera utilis\'E9e en tant que nom de fichier.\par
+\par
+ \tab \par
+\tab \par
+\cf0\cf2\fs32\b Commandes sur les Lignes et les Colonnes\cf0\fs24\b0 \par
+ \par
+     ir, ic      \tab \tab Ins\'E8re une nouvelle ligne / colonne vide.\par
+     ar, ac      \tab \tab Ins\'E8re une copie de la ligne / colonne courante.\par
+     dr, dc      \tab Supprime la ligne /colonne courante.\par
+     pr, pc, pm  \tab Restaure les cellules supprim\'E9es dans le tableau.\par
+                 \tab \tab Ins\'E8re les lignes, les colonnes ou fusionne les cellules.\par
+     vr, vc      \tab \tab Retire les expressions des lignes /colonnes concern\'E9es\par
+\tab \tab \tab \tab en ne conservant que les valeurs.      \tab \par
+     Zr, Zc      \tab Masque la ligne / colonne courante.\par
+     sr, sc      \tab \tab Montre les lignes / colonnes masqu\'E9es.\par
+     f           \tab \tab D\'E9finit le format d\rquote affichage pour chaque valeur\par
+\tab \tab \tab \tab dans cette colonne. Saisit la largeur du champ,\par
+\tab \tab \tab \tab le nombre de chiffres apr\'E8s la virgules. Un prefixe \par
+\tab \tab \tab \tab num\'E9rique permet de modifier plusieurs colonnes \'E0\par
+\tab \tab \tab \tab la fois.\par
+ \par
+     Les commandes qui d\'E9placent ou copient des cellules ajustent aussi\par
+\tab les r\'E9f\'E9rences des lignes et des colonnes dans les expressions des\par
+\tab nouvelles cellules.\par
+\tab Utilisez "fixed" ou le pr\'E9fixe $ pour emp\'EAcher des ajustements.\par
+      \par
+     @myrow, @mycol        \tab renvoie la ligne ou la colonne de la cellule courante.\par
+     @lastrow, @lastcol    \tab Idem (?)\par
+\par
+\tab \par
+\cf0\cf2\fs32\b Commandes sur les s\'E9ries\cf0\fs24\b0 \par
+\par
+     rx   \tab Efface une s\'E9rie. \par
+     rv   \tab Retire les expressions au sein d\rquote une s\'E9rie de cellules, en ne\par
+\tab \tab conservant que les valeurs.\par
+     rc   \tab Copie une s\'E9rie source vers une s\'E9rie de destination.\par
+     rf   \tab Remplit une s\'E9rie avec des valeurs constantes d\'E9butant\par
+          \tab par une valeur et augmentant avec un incr\'E9ment donn\'E9.\par
+     rd   \tab Associe un nom \'E0 une cellule ou \'E0 une s\'E9rie de cellules.  Indiquez\par
+\tab \tab un nom entre guillemets, ou bien un nom de cellule comme\par
+          \tab "A10" ou encore une s\'E9rie comme "a1:b20".\par
+     rl   \tab Prot\'E8ge une cellule ou une s\'E9rie de cellules, c-\'E0-d interdit leur\par
+\tab \tab modification.\par
+     rU   \tab Supprime la protection d\rquote un cellule, c-\'E0-d rend celle-ci\par
+\tab \tab modifiable.\par
+     rs   \tab Affiche les noms des s\'E9ries actuellement d\'E9finis. Les filtre dans\par
+\tab \tab l\rquote ordre alphab\'E9tique.\par
+     ru   \tab Utilisez cette commande pour supprimer un nom pr\'E9c\'E9demment \par
+\tab \tab associ\'E9  \'E0 une s\'E9rie.\par
+     rF   \tab Applique un format de chaine \'E0 une s\'E9rie de cellules.\par
+ \par
+     Les op\'E9rations sur les s\'E9ries affectent une r\'E9gion rectangulaire de l\rquote \'E9cran\par
+\tab d\'E9finie par la cellule en haut \'E0 gauche et la cellule en bas \'E0 droite \par
+\tab de cette r\'E9gion.\par
+     Une s\'E9rie est d\'E9sign\'E9e par les noms de ces deux cellules s\'E9par\'E9es par\par
+\tab deux points ":", comme par exemple : "a20:k52". Une  autre mani\'E8re\par
+\tab de r\'E9f\'E9rencer une s\'E9rie, c\rquote est d\rquote utiliser un nom pr\'E9c\'E9demment d\'E9fini\par
+\tab au moyen de lacommande \i rd\i0 .\par
+ \par
+\par
+\par
+\cf0\cf2\fs32\b Commandes diverses\cf0\fs24\b0 \par
+ \par
+     Q q ^C   \tab \tab Quitter leprogramme.\par
+     ^G ESC   \tab Ignorer la saisie de lacommande en cours.\par
+     ?        \tab \tab Aide (affich\'E9e dans la fen\'EAtre du tableur)\par
+     !        \tab \tab Suivi d\rquote une commande externe.  Saisissez cette commande\par
+\tab \tab \tab \tab pour l\rquote ex\'E9cuter. Sans commande: ouvre un interpr\'E9teur\par
+\tab \tab \tab \tab de commande (shell) interactif.\par
+\tab !!\tab \tab \tab R\'E9p\'E8te la commande externe pr\'E9c\'E9dente.\par
+     ^L       \tab \tab Rafraichit l\rquote \'E9cran.\par
+     ^R       \tab \tab Rafraichit l\rquote \'E9cran.  Met en \'E9vidence les cellules avec des \par
+\tab \tab \tab \tab valeurs sans expression.\par
+     ^X       \tab \tab Rafraichit l\rquote \'E9cran.  Affiche les formules, pas les valeurs.\par
+     C        \tab \tab Rafraichit l\rquote \'E9cran en recentrant la ligne qui contient\par
+\tab \tab \tab \tab la cellule courante.\par
+     @        \tab \tab Recalcule le tableau.\par
+     TAB      \tab \tab Quand le curseur est plac\'E9 sur la ligne sup\'E9rieure, la \par
+\tab \tab \tab \tab touche TAB permet d\'E9marrer ou d\rquote arr\'EAter l\rquote affichage\par
+\tab \tab \tab \tab de la s\'E9rie par d\'E9faut.\par
+\par
+ \par
+\cf0\cf2\fs32\b Nom de Variable\cf0\fs24\b0 \par
+ \par
+     K20    \tab La ligne et la colonne peuvent s\rquote ajuster lors de la copie.\par
+     \cf0\cf2 $\cf0 K\cf0\cf2 $\cf0 20  \tab Ligne et colonne demeurent fixes en cas de copie.\par
+     \cf0\cf2 $\cf0 K20   \tab La ligne s\rquote ajuste ; la colonne demeure fixe en cas de copie.\par
+     K\cf0\cf2 $\cf0 20   \tab La ligne demeure fixe ; la colonne s\rquote ajuste en cas de copie.\par
+     \par
+\tab \cf0\cf2\i Fixed\cf0\i0   \tab Pr\'E9fixe qui maintient fig\'E9es les expessions suivantes \par
+\tab \tab \tab en cas de copie.\par
+     \par
+\tab Cellules et s\'E9ries peuvent recevoir un alias via la commande \i rd\i0 .\par
+ \par
+\par
+ \cf0\cf2\fs32\b Expressions\cf0 \par
+\pard\ql\fs24\b0\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc \par
+\pard\ql\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\ql      -e      \tab N\'E9gation                \tab \tab e<=e  \tab \tab Inf\'E9rieur ou \'E9gal\par
+     e+e     \tab Addition                \tab \tab e=e   \tab \tab \'C9gal\par
+     e-e     \tab Soustraction             \tab \tab e!=e  \tab \tab Diff\'E9rent\par
+     e*e     \tab Multiplication          \tab \tab e>=e  \tab \tab Sup\'E9rieur ou \'E9gal\par
+     e/e     \tab Division                \tab \tab \tab e>e  \tab \tab Sup\'E9rieur\par
+     e%e     \tab Modulo                  \tab \tab e<e  \tab \tab Inf\'E9rieur\par
+     e^e     \tab Puissance          \tab \tab \tab e&e  \tab \tab Op\'E9rateur logique ET\par
+     ~e      \tab Op\'E9rateur logique NON    \tab e|e  \tab \tab \tab Op\'E9rateur logique OU\par
+     \par
+\tab e?e1:e2\par
+\tab @if(e,e1,e2)\par
+             Condition: Si e n\rquote est pas nul alors e1, sinon e2.\par
+     \tab \tab Les termes peuvent \'EAtre des constantes, des variables, \par
+\tab \tab et des expressions entre parenth\'E8ses.\par
+ \par
+\par
+\par
+\cf0\cf2\fs32\b Fonctions sur les s\'E9ries\cf0\fs24\b0 \par
+ \par
+     @sum(r)           \tab Somme de toutes les cellules valides de la s\'E9rie\par
+     @prod(r)          \tab Produit de toutes les cellules valides de la s\'E9rie\par
+     @avg(r)           \tab Moyenne de toutes les \cf0\cf1 cellules valides de la s\'E9rie\cf0 \par
+     @count(r)         \tab D\'E9nombre toutes les \cf0\cf1 cellules valides de la s\'E9rie\cf0 \par
+     @max(r)           \tab Renvoie la valeur maximum de la s\'E9rie\par
+     @min(r)           \tab Renvoie la valeur minimum de la s\'E9rie\par
+     @stddev(r)        \tab Renvoie l\rquote \'E9cart-type de la s\'E9rie \par
+     @index(e,r) @stindex(e,r)\par
+                       \tab \tab Renvoie la valeur num\'E9rique / la chaine\par
+\tab \tab \tab \tab \tab de la cellule dont l\rquote indice est e dans la s\'E9rie r.\par
+     @lookup(e,r) @hlookup(e,r,n) @vlookup(e,r,n)\par
+                       \tab \tab Recherche dans la s\'E9rie r une valeur qui co\'EFncide\par
+\tab \tab \tab \tab \tab avec e.  Si e est un nombre, la derni\'E8re valeur <= e\par
+                       \tab \tab correspond; si c\rquote est une chaine, une correspondance\par
+\tab \tab \tab \tab \tab exacte est requise.\par
+                       \tab \tab \i @lookup\i0  recherche une seule ligne ou colonne et \par
+\tab \tab \tab \tab \tab renvoie la valeur de la colonne ou ligne; \i @hlookup\i0 \par
+                       \tab \tab (\i @vlookup\i0 ) cherche respectivement la premi\'E8re \par
+\tab \tab \tab \tab \tab ligne (colonne) dans la s\'E9rie r et renvoie  la valeur\par
+\tab \tab \tab \tab \tab n colonnes (lignes) de la correspondance trouv\'E9e.\par
+\par
+ \par
+\cf0\cf2\fs32\b Fonctions num\'E9riques\cf0\fs24\b0 \par
+ \par
+     @atan2(e1,e2)     \tab \tab Arc tangente de e1/e2.\par
+     @ceil(e)          \tab \tab Plus petit entier non inf\'E9rieur \'E0 e.\par
+     @eqs(se1,se2)     \tab \tab 1 si l\rquote expression de chaine se1 a la m\'EAme valeur que se2\par
+     @exp(e)           \tab \tab Fonction exponentielle de e.\par
+     @abs(e) @fabs(e)  \tab Valeur absolue de e.\par
+     @floor(e)         \tab \tab Le plus grand entier pas plus grand que e.\par
+     @hypot(x,y)       \tab \tab Sqrt(x*x+y*y).\par
+     @max(e1,e2,...)   \tab \tab Maximum des valeurs de e1, e2...\par
+     @min(e1,e2,...)   \tab \tab Minimum des valeurs de e1, e2...\par
+     @nval(se,e)       \tab \tab Valeur num\'E9rique d\rquote une cellule nomm\'E9e se.\par
+     @pi      \tab \tab \tab \tab Constante proche de pi.\par
+     @pow(e1,e2)       \tab \tab e1 \'E9lev\'E9 \'E0 la puissance de e2.\par
+     @rnd(e)           \tab \tab Arrondi \'E0 l\rquote entier le plus proche.\par
+     @round(e,n)       \tab \tab Arrondi de e \'E0 n d\'E9cimales.\par
+     @sqrt(e)          \tab \tab Racine carr\'E9e de e.\par
+     @ston(se)         \tab \tab Convertit expression se en nombre\par
+     @ln(e)   @log(e)           Logarithme naturel de e  / dans la base 10\par
+     @dtr(e)  @rtd(e)          Convertit des degr\'E9s vers / depuis des radians.\par
+     \par
+\tab @cos(e)  @sin(e)  @tan(e)  \tab Fonctions trigonom\'E9triques avec des \par
+\tab \tab \tab \tab \tab \tab \tab \tab arguments en radians.\par
+      @asin(e) @acos(e) @atan(e) \tab Inverse des fonctions trigonom\'E9triques.\par
+ \par
+\par
+\cf0\cf2\fs32\b Fonctions sur les chaines\cf0\fs24\b0 \par
+\par
+     #                 \tab \tab \tab Concat\'E9natation de chaines.  Par  exemple, \par
+\tab \tab \tab \tab \tab \tab la chaine expression:\par
+\tab \tab \tab \tab \tab \tab A0 # "zy dog"\par
+\tab \tab \tab \tab \tab \tab fournit:\par
+                       \tab \tab \tab "the lazy dog" \par
+\tab \tab \tab \tab \tab \tab si A0 est "the la".\par
+     @substr(se,e1,e2) \tab Extrait les caract\'E8res de \i e1\i0  \'E0 \i e2\i0  \'E0 partir de la chaine\par
+                       \tab \tab \tab expression \i se\i0 .  Par exemple,\par
+                       \tab \tab \tab \i @substr("Nice jacket" 4, 7)\i0 \par
+\tab \tab \tab \tab \tab \tab fournit:\par
+                       \tab \tab \tab "e ja".\par
+     @fmt(se,e)        \tab \tab Convertit un nombre en chaine en utilisant \i sprintf\i0 (3).\par
+                       \tab \tab \tab Par exemple:\par
+\tab \tab \tab \tab \tab \tab @fmt("*%6.3f*",10.5)\par
+\tab \tab \tab \tab \tab \tab fournit:\par
+\tab \tab \tab \tab \tab \tab "*10.500*\rquote \rquote \par
+\tab \tab \tab \tab \tab \tab Les formats \'E0 employer sont: e, E, f, g et G.\par
+     @sval(se,e)       \tab \tab Renvoie la partie chaine de la cellule d\'E9sign\'E9e par son \tab \tab \tab \tab \tab \tab \tab \tab \par
+\tab \tab \tab \tab \tab \tab nom.\par
+     @ext(se,e)        \tab \tab Ex\'E9cute une fonction  externe (programme ou\par
+                       \tab \tab \tab script).  Convertit e en une chaine et l\rquote ajoute \'E0  comme\par
+\tab \tab \tab \tab \tab \tab argument \'E0 la ligne de commande.  @ext fournit\par
+                       \tab \tab \tab une chaine : lapremi\'E8re ligne affich\'E9e sur la sortie\par
+                       \tab \tab \tab standard par la commande ex\'E9cut\'E9e.\par
+     @coltoa(e)       \tab \tab Renvoie la lettre de la colonne(s) \'E0 partir du \par
+\tab \tab \tab \tab \tab \tab nombre fourni.\par
+     @upper(e) @lower(e)   Transforme la casse (majuscule /minuscule) de \par
+\tab \tab \tab \tab \tab \tab la chaine.\par
+     @capital(e)       \tab \tab Renvoie la chaine avec les mots en capitale.\par
+     \par
+\tab Les expressions de chaine sont constitu\'E9es par des chaines constantes \par
+\tab (caract\'E8res entre guillements), des variables et des fonctions de chaine.\par
+\par
+ \par
+\cf0\cf2\fs32\b Fonctions financi\'E8res\cf0\fs24\b0 \par
+ \par
+     @pmt(e1,e2,e3)    @pmt(60000,.01,360)\par
+\tab \tab \tab    Calcule les mensualit\'E9s pour un pr\'EAt de \par
+                        60000\uc0 \u8364  \'E0 un taux d\rquote int\'E9r\'EAts annuels de 12% \par
+                        (.01 par  mois) sur 30 ans (360 mois).\par
+ \par
+     @fv(e1,e2,e3)     @fv(100,.005,36) \par
+\tab \tab \tab    Calcule la future valeur\par
+                       de 36 mensualit\'E9s de 100\u8364  \'E0 un taux d\rquote in\'E9r\'EAts\par
+\tab \tab \tab    de 6% (.005 par mois).  R\'E9pond \'E0 la question: \par
+\tab \tab \tab    "Combien aurai-je au bout de 36 mois\par
+                       si je d\'E9pose 100\u8364  par mois sur un compte\par
+\tab \tab \tab    d\rquote \'E9pargne r\'E9mun\'E9r\'E9 \'E0 6% d\rquote int\'E9r\'EAt ?"\par
+ \par
+     @pv(e1,e2,e3)     @pv(1000,.015,36) \par
+\tab \tab \tab    Calcule la valeur actuelle d\rquote une annuit\'E9 ordinaire\par
+\tab \tab \tab    de 36 mensualit\'E9s de 1000\u8364  \'E0 un taux d\rquote int\'E9r\'EAt\par
+\tab \tab \tab    de 18% annuel. R\'E9pond \'E0 la question :\par
+\tab \tab \tab    "Combien puis-je emprunter \'E0 18% sur 30 ans si\par
+                       paye 1000\u8364  par mois ?\rquote \rquote \par
+ \par
+\par
+\par
+\cf0\cf2\fs32\b Fonctions sur les heures et les dates\cf0\fs24\b0 \par
+ \par
+     @now             \tab Renvoie l\rquote heure encod\'E9e en secondes depuis 1970.\par
+     @dts(e1,e2,e3)    \tab Renvoie e1/e2/e3 encod\'E9s en secondes depuis 1970.\par
+                       \tab \tab Aussi bien m/d/y ou y/m/d peuvent \'EAtre utilis\'E9s \par
+\tab \tab \tab \tab \tab (l\rquote ann\'E9e doit inclure le si\'E8cle), toutefois  y/m/d est\par
+\tab \tab \tab \tab \tab le format pr\'E9f\'E9rentiel.\par
+     @tts(h,m,s)       \tab Renvoie h:m:s encod\'E9 en secondes depuis minuit.\par
+ \par
+     Tout ce qui suit prend en argument des secondes:\par
+ \par
+     @date(e)          \tab Convertit l\rquote heure fournie en secondes en date\par
+                       \tab \tab sous forme d\rquote une chaine de 24 caract\'E8res selon le\par
+\tab \tab \tab \tab \tab format:\par
+                       \tab \tab "Sun Sep 16 01:03:52 1973\rquote \rquote \par
+\tab \tab \tab \tab \tab Notez que vous pouvez extraire des parties de cette\par
+\tab \tab \tab \tab \tab chaine avecla fonction \i @substr\i0 .\par
+     @year(e)          \tab Renvoie l\rquote ann\'E9e. Les ann\'E9es valides d\'E9butent en 1970.\par
+     @month(e)         \tab Renvoie le mois: 1 (Jan) \'E0 12 (D\'E9c).\par
+     @day(e)           \tab Renvoie le jour du mois: 1 to 31.\par
+     @hour(e)          \tab Renvoie le nombre d\rquote heures depuis minuit: 0 \'E0 23.\par
+     @minute(e)        \tab Renvoie le nombre de minutes depuis la derni\'E8re\par
+                      \tab \tab heure \'E9coul\'E9e: 0 \'E0 59.\par
+     @second(e)        \tab Renvoie le nombre de secondes depuis la derni\'E8re \par
+\tab \tab \tab \tab \tab minute \'E9coul\'E9e.\par
+\par
+\par
+\par
+\par
+}

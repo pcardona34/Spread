@@ -1,0 +1,368 @@
+{\rtf1\ansi\ansicpg1252\cocoartf102{\fonttbl\f0\fnil DejaVu Sans;}
+{\colortbl;\red0\green0\blue255;\red88\green151\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc\f0\fs24 \par
+\fs32\b Overview\fs24\b0 \par
+\pard\ql\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\ql  \par
+\tab Toggle Options\par
+\tab Set Options\par
+\tab Cursor movement commands\par
+\tab Cell entry and editing commands\par
+\tab Line Editing\par
+\tab File commands\par
+\tab Row and column commands\par
+\tab Range commands\par
+\tab Miscellaneous commands\par
+\tab Variable names/Expressions\par
+\tab Range functions\par
+\tab Numeric functions\par
+\tab String functions\par
+\tab Financial functions\par
+\tab Time and date functions\par
+ \par
+\cf1\fs32\b \par
+Toggle Options\cf0\fs24\b0 \par
+ \par
+     \cf0\cf2 ^To\cf0   Toggle options. Toggle one option selected by o:\par
+          \cf0\cf2 a\cf0     Recalculate automatically or on \lquote \lquote @\rquote \rquote  commands.\par
+         \cf0\cf2  o\cf0     Optimize expressions upon entry if enabled.\par
+          \cf0\cf2 c\cf0     Current cell highlighting enable/disable.\par
+          \cf0\cf2 e\cf0     External function execution enable/disable.\par
+         \cf0\cf2  l\cf0      Autolabeling defined cells enable/disable.\par
+          \cf0\cf2 n\cf0     If enabled, a digit starts a numeric value.\par
+          \cf0\cf2 t\cf0     Top line display enable/disable.\par
+          \cf0\cf2 x\cf0     Encrypt/decrypt database and listing files (Not available).\par
+          \cf0\cf2 $\cf0     Dollar prescale.  If enabled, all numeric constants\par
+               (not expressions) entered are multipled by 0.01.\par
+         \cf0\cf2  r\cf0     Newline action.  Toggle between no action, move down\par
+               after entry and move right after entry.\par
+         \cf0\cf2  z\cf0     Set the newline action limits to the current row and column\par
+            \tab    (for r && z see also set rowlimit=n, collimit=n)\par
+\par
+\par
+\cf0\cf1\fs32\b Set Options\cf0\fs24\b0 \par
+ \par
+     \cf0\cf2 S\cf0   Set options.  Options include:\par
+          autocalc      \tab Automatic recalculation.\par
+          byrows        \tab Recalculate in row order. (default)\par
+          bycols         \tab Recalculate in column order.\par
+          optimize      \tab Optimize expressions upon entry. (default off)\par
+          iterations=n  \tab Set the number of iterations allowed. (10)\par
+          tblstyle=xx   \tab Set \lquote \lquote T\rquote \rquote  output style to:\par
+                        \tab \tab 0 (none), tex, latex, slatex, or tbl.\par
+          rndtoeven     \tab Round *.5 to nearest even number instead of\par
+                        \tab \tab always up.\par
+          rowlimit=n    \tab Set the remembered row limit for newline action.\par
+          collimit=n    \tab Set the remembered column limit for newline action.\par
+                        \tab \tab (rowlimit and collimit can both be set by ^Tz)\par
+ \par
+\par
+\cf0\cf1\fs32\b Cell cursor movement (always OK)\cf0\fs24\b0 \par
+ \par
+     ^N ^P      \tab Down, up\par
+     j k l h    \tab \tab Down, up, right, left\par
+     \tab \tab \tab \tab Arrow keys (if the terminal and termcap support them.)\par
+     ^Ed        \tab \tab Go to end of range.  Follow ^E by a direction indicator\par
+               \tab \tab  such as ^P or j.\par
+ \par
+     J K L H   \tab \tab Down, up, right, left by 1/2 pages (or \rquote pagesize\rquote  rows)\par
+     SPACE      \tab Forward\par
+     ^H         \tab \tab Back\par
+     TAB        \tab \tab Forward, otherwise starts/ends a range\par
+     ^          \tab \tab Up to row 0 of the current column.\par
+     #          \tab \tab Down to the last valid row of the current column.\par
+     0          \tab \tab Back to column A.  Preface with ^U if numeric mode.\par
+     $          \tab \tab Forward to the last valid column of the current row.\par
+     b          \tab \tab Back then up to the previous valid cell.\par
+     w          \tab \tab Forward then down to the next valid cell.\par
+     g          \tab \tab Go to a cell.  Cell name, range name, quoted string,\par
+                \tab \tab a number, \rquote error\rquote , or \rquote invalid\rquote  to specify which cell.\par
+     \lquote  \rquote         \tab \tab Go to a marked cell (see help screen e for more info.\par
+\par
+\par
+\cf0\cf1\fs32\b Cell entry and editing commands\cf0\fs24\b0 \par
+ \par
+     =    \tab \tab Enter a numeric constant or expression.\par
+     <    \tab \tab Enter a left justified string or string expression.\par
+     \\\\    \tab \tab Enter a centered label.\par
+     >    \tab \tab Enter a right justified string or string expression.\par
+     e    \tab \tab Edit the current cell\rquote s numeric value.\par
+     E    \tab \tab Edit the current cell\rquote s string part.\par
+     F    \tab \tab Assign a format to the current cell\rquote s numeric value.\par
+     x    \tab \tab Clear the current cell.\par
+     m    \tab \tab Followed by any lowercase letter, marks the current cell\par
+          \tab \tab with that letter.\par
+     c    \tab \tab Copy a marked cell to the current cell.\par
+     +    \tab \tab Increment numeric part\par
+     -    \tab \tab Decrement numeric part\par
+  RETURN  \tab Enter insert mode if the input line was empty (ESC to edit)\par
+ \par
+     In numeric mode, a decimal digit, \lquote \lquote +\rquote \rquote , \lquote \lquote -\rquote \rquote , and \lquote \lquote .\rquote \rquote  all start\par
+     a new numeric constant or expression.\par
+ \par
+\par
+\cf0\cf1\fs32\b Line Editor\cf0\fs24\b0 \par
+ \par
+     Hitting the ESC key while entering any command on the top line\par
+     will start a one-line vi-style editor.  Supported commands:\par
+ \par
+     ESC q        \tab Abort command entry.\par
+     h l          \tab \tab Move cursor forward, backward.\par
+     0 $          \tab Move cursor to the beginning, end of the line.\par
+     b w         \tab \tab Move cursor forward/back one word.\par
+     e            \tab \tab Move cursor to next end-of-word.\par
+     fc           \tab \tab Move cursor to character c.\par
+     tc           \tab \tab Move the cursor to the character before c.\par
+     i a         \tab \tab Enter insert mode before/after the cursor.\par
+     I A          \tab \tab Move to column 0/end of line and enter insert mode.\par
+     x X          \tab Delete the character under/before the cursor.\par
+     rc           \tab \tab Replace the character under the cursor with c.\par
+     cm dm        \tab Change/Delete - m = b,e,f,h,l,t or w.\par
+     R           \tab \tab Enter replace (overstrike) mode.\par
+     s            \tab \tab Delete character under cursor and enter insert mode.\par
+     + j - k / ?  \tab Forward/backward/search the command history.\par
+     n N          \tab Repeat last history search (N = opposite direction).\par
+     . u          \tab \tab Repeat/undo the last command.\par
+     ^V           \tab Enter navigate mode.  Another ^V enters current cell address.\par
+     ^W           \tab Type, in the command line, the current cell\rquote s expression.\par
+     ^A           \tab Type, in the command line, the current cell\rquote s numeric value.\par
+\par
+\par
+\cf0\cf1\fs32\b File commands\cf0\fs24\b0 \par
+ \par
+     G    \tab Get a new database from a file. \par
+     M    \tab Merge a new file into the current database.\par
+     P    \tab Put the current database into a file.\par
+     W    \tab Write a listing of the current database into a file in\par
+          \tab a form that matches its appearance on the screen.\par
+     T    \tab Write a listing of the current database to a file, but\par
+          \tab put delimiters between each pair of fields.\par
+          \tab Optionally brackets output with control lines for \lquote \lquote tbl\rquote \rquote ,\par
+          \tab \lquote \lquote LaTeX\rquote \rquote , \lquote \lquote SLaTex\rquote \rquote , or \lquote \lquote TeX\rquote \rquote .\par
+ \par
+     \lquote \lquote "| program"\rquote \rquote  for a file name will pipe output to\par
+     a program for Put, Write and Table.  If a cell name is used\par
+     as the file name, the cell\rquote s string part will be used as the\par
+     file name.\par
+ \par
+\par
+\cf0\cf1\fs32\b Row and column commands\cf0\fs24\b0 \par
+ \par
+     ir, ic      \tab \tab Insert a new, empty row (column)\par
+     ar, ac      \tab \tab Append a new copy of the current row (column)\par
+     dr, dc      \tab Delete the current row (column)\par
+     pr, pc, pm  \tab Pull deleted cells back into the spreadsheet\par
+                 \tab \tab Insert rows, columns or merge the cells.\par
+     vr, vc      \tab \tab Remove expressions from the affected rows (columns),\par
+                 \tab \tab leaving only the values.\par
+     Zr, Zc      \tab Hide (\lquote \lquote zap\rquote \rquote ) the current row (column)\par
+     sr, sc      \tab \tab Show hidden rows (columns)\par
+     f           \tab \tab Set the output format to be used with the values of\par
+                 \tab \tab each cell in this column.  Enter field width and\par
+                 \tab \tab number of fractional digits.  A preceding count can be\par
+                 \tab \tab used to change more than one column.\par
+ \par
+     Commands which move or copy cells also modify the row and column \par
+     references in the new cell expressions.  Use \lquote \lquote fixed\rquote \rquote  or the\par
+     "$" style cell reference to supress the change.\par
+ \par
+     @myrow, @mycol        \tab return the row or column of the current cell\par
+     @lastrow, @lastcol    \tab return the row or column of the current cell\par
+\par
+\par
+\cf0\cf1\fs32\b Range commands\cf0\fs24\b0 \par
+\par
+     rx   \tab Clear a range. \par
+     rv   \tab Remove the expressions from a range of cells, leaving \par
+          \tab just the values.\par
+     rc   \tab Copy a source range to a destination range.\par
+     rf   \tab Fill a range with constant values starting with a given\par
+          \tab value and increasing by a given increment.\par
+     rd   \tab Assign a name to a cell or a range of cells.  Give the\par
+          \tab the name, surrounded by quotes, and either a cell name such\par
+          \tab as \lquote \lquote A10\rquote \rquote  or a range such as \lquote \lquote a1:b20\rquote \rquote .\par
+     rl   \tab Locks a cell or a range of cells, i.e makes it unchangeable.\par
+     rU   \tab Unlocks a locked cell, i.e makes it changeable.\par
+     rs   \tab Shows the currently defined range names.  Pipe output to\par
+          \tab sort, then to less.\par
+     ru   \tab Use this command to undefine a previously defined range name.\par
+     rF   \tab Assign a format string to a range of cells.\par
+ \par
+     Range operations affect a rectangular region on the screen\par
+     defined by the upper left and lower right cells in the region.\par
+     A range is specified by giving the cell names separated by \lquote \lquote :\rquote \rquote ,\par
+     such as \lquote \lquote a20:k52\rquote \rquote .  Another way to refer to a range is to use\par
+     a name previously defined using \lquote \lquote rd\rquote \rquote .\par
+ \par
+\par
+\cf0\cf1\fs32\b Miscellaneous commands\cf0\fs24\b0 \par
+ \par
+     Q q ^C   \tab \tab Exit from the program.\par
+     ^G ESC   \tab Abort entry of the current command.\par
+     ?        \tab \tab Help\par
+     !        \tab \tab Shell escape.  Enter a command to run.  \lquote \lquote !!\rquote \rquote  repeats\par
+             \tab \tab the last command.  Just \lquote \lquote !\rquote \rquote  starts an interactive shell.\par
+     ^L       \tab \tab Redraw the screen.\par
+     ^R       \tab \tab Redraw the screen.  Highlight cells with values but no\par
+              \tab \tab expressions.\par
+     ^X       \tab \tab Redraw the screen.  Show formulas, not values.\par
+     C        \tab \tab Redraw the screen with the row containing the current cell\par
+              \tab \tab centered.\par
+     @        \tab \tab Recalculate the spreadsheet.\par
+     TAB      \tab \tab When the character cursor is on the top line TAB can be used\par
+              \tab \tab to start or stop the display of the default range.\par
+\par
+ \par
+\cf0\cf1\fs32\b Variable names\cf0\fs24\b0 \par
+ \par
+     K20    \tab Row and column can vary on copies.\par
+     $K$20  \tab Row and column stay fixed on copies.\par
+     $K20   \tab Row can vary; column stays fixed on copies.\par
+     K$20   \tab Row stays fixed; column can vary on copies.\par
+     \par
+\tab Fixed  holds following expession fixed on copies.\par
+     Cells and ranges can be given a symbolic name via \lquote \lquote rd\rquote \rquote .\par
+ \par
+ \cf0\cf1\fs32\b Expressions\cf0 \par
+\pard\ql\fs24\b0\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc \par
+\pard\ql\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\ql      -e      \tab Negation                \tab \tab e<=e  \tab \tab Less than or equal\par
+     e+e     \tab Addition                \tab \tab e=e   \tab \tab Equal\par
+     e-e     \tab Subtraction             \tab \tab e!=e  \tab \tab Not Equal\par
+     e*e     \tab Multiplication          \tab \tab e>=e  \tab \tab Greater than or equal\par
+     e/e     \tab Division                \tab \tab \tab e>e  \tab \tab Greater than\par
+     e%e     \tab Modulo                  \tab \tab e<e  \tab \tab Less than\par
+     e^e     \tab Exponentiation          \tab \tab e&e  \tab \tab Boolean operator AND.\par
+     ~e      \tab Boolean operator NOT    \tab e|e  \tab \tab \tab Boolean operator OR\par
+     \par
+\tab e?e1:e2  or @if(e,e1,e2)\par
+             Conditional: If e is non zero then then e1, else e2.\par
+     \tab \tab Terms may be constants, variables, and parenthesized expressions.\par
+ \par
+\par
+\cf0\cf1\fs32\b Range functions\cf0\fs24\b0 \par
+ \par
+     @sum(r)           \tab Sum all valid cells in the range.\par
+     @prod(r)          \tab Multiply together all valid cells in the range.\par
+     @avg(r)           \tab Average all valid cells in the range.\par
+     @count(r)         \tab Count all valid cells in the range.\par
+     @max(r)           \tab Return the maximum value in the range.\par
+     @min(r)           \tab Return the minimum value in the range.\par
+     @stddev(r)        \tab Return the sample standard deviation of \par
+                       \tab \tab the cells in the range.\par
+     @index(e,r) @stindex(e,r)\par
+                       \tab \tab Return the numeric (string) value of the cell at\par
+                       \tab \tab index e into range r.\par
+     @lookup(e,r) @hlookup(e,r,n) @vlookup(e,r,n)\par
+                       \tab \tab Search through the range r for a value that\par
+                       \tab \tab matches e.  If e is numeric, the last value <= e\par
+                       \tab \tab matches; if string, an exact match is required.\par
+                       \tab \tab @lookup searches a single row (column) and returns\par
+                      \tab \tab the value from the next column (row); @hlookup\par
+                       \tab \tab (@vlookup) searches the first row (column) in r and\par
+                       \tab \tab returns the value n columns (rows) from the match.\par
+\par
+\par
+\cf0\cf1\fs32\b Numeric functions\cf0\fs24\b0 \par
+ \par
+     @atan2(e1,e2)     \tab \tab Arc tangent of e1/e2.\par
+     @ceil(e)          \tab \tab Smallest integer not less than e.\par
+     @eqs(se1,se2)     \tab \tab 1 if string expr se1 has the same value as se2.\par
+     @exp(e)           \tab \tab Exponential function of e.\par
+     @abs(e) @fabs(e)  \tab Absolute value of e.\par
+     @floor(e)         \tab \tab The largest integer not greater than e.\par
+     @hypot(x,y)       \tab \tab Sqrt(x*x+y*y).\par
+     @max(e1,e2,...)   \tab \tab The maximum of the values of the e\rquote s.\par
+     @min(e1,e2,...)   \tab \tab The minimum of the values of the e\rquote s\par
+     @nval(se,e)       \tab \tab The numeric value of a named cell.\par
+     pi       @pi      \tab \tab \tab A constant quite close to pi.\par
+     @pow(e1,e2)       \tab \tab e1 raised to the power of e2.\par
+     @rnd(e)           \tab \tab Round e to the nearest integer.\par
+     @round(e,n)       \tab \tab Round e to n decimal places.\par
+     @sqrt(e)          \tab \tab Square root of e.\par
+     @ston(se)         \tab \tab Convert string expr se to a numeric\par
+     @ln(e)   @log(e)           Natural/base 10 logarithm of e.\par
+     @dtr(e)  @rtd(e)          Convert degrees to/from radians.\par
+     \par
+\tab @cos(e)  @sin(e)  @tan(e)  \tab Trig functions of radian arguments.\par
+      @asin(e) @acos(e) @atan(e) \tab Inverse trig function.\par
+ \par
+\par
+\cf0\cf1\fs32\b String functions\cf0\fs24\b0 \par
+\par
+     #                 \tab \tab \tab Concatenate strings.  For example, the\par
+                       \tab \tab \tab string expression \lquote \lquote A0 # "zy dog"\rquote \rquote  yields\par
+                       \tab \tab \tab \lquote \lquote the lazy dog\rquote \rquote  if A0 is \lquote \lquote the la\rquote \rquote .\par
+     @substr(se,e1,e2) \tab Extract characters e1 through e2 from the\par
+                       \tab \tab \tab string expression se.  For example,\par
+                       \tab \tab \tab \lquote \lquote @substr("Nice jacket" 4, 7)\rquote \rquote  yields \par
+                       \tab \tab \tab \lquote \lquote e ja\rquote \rquote .\par
+     @fmt(se,e)        \tab \tab Convert a number to a string using sprintf(3).\par
+                       \tab \tab \tab For example,  \lquote \lquote @fmt("*%6.3f*",10.5)\rquote \rquote  yields\par
+                       \tab \tab \tab \lquote \lquote *10.500*\rquote \rquote .  Use formats are e, E, f, g, and G.\par
+     @sval(se,e)       \tab \tab Return the string value of a cell selected by name.\par
+     @ext(se,e)        \tab \tab Call an external function (program or\par
+                       \tab \tab \tab script).  Convert e to a string and append it\par
+                       \tab \tab \tab to the command line as an argument.  @ext yields\par
+                       \tab \tab \tab a string: the first line printed to standard\par
+                       \tab \tab \tab output by the command.\par
+     @coltoa(e)       \tab \tab Return the column letter(s) from the passed number\par
+     @upper(e) @lower(e)   Return the string in upper/lower case\par
+     @capital(e)       \tab \tab Return the string with words in upper case\par
+     \par
+\tab String expressions are made up of constant strings (characters\par
+     surrounded by quotes), variables, and string functions.\par
+\par
+\par
+\cf0\cf1\fs32\b Financial functions\cf0\fs24\b0 \par
+ \par
+     @pmt(e1,e2,e3)    @pmt(60000,.01,360)\par
+\tab \tab \tab    computes the monthly\par
+                       payments for a $60000 mortgage at 12%\par
+                       annual interest (.01 per month) for 30\par
+                       years (360 months).\par
+ \par
+     @fv(e1,e2,e3)     @fv(100,.005,36) \par
+\tab \tab \tab    computes the future value\par
+                       of 36 monthly payments of $100 at 6%\par
+                       interest (.005 per month).  It answers the\par
+                       question:  \lquote \lquote How much will I have in 36\par
+                       months if I deposit $100 per month in a\par
+                       savings account paying 6% interest com-\par
+                       pounded monthly?\rquote \rquote \par
+ \par
+     @pv(e1,e2,e3)     @pv(1000,.015,36) \par
+\tab \tab \tab    computes the present\par
+                       value of an ordinary annuity of 36\par
+                       monthly payments of $1000 at 18% annual\par
+                       interest.  It answers the question: \lquote \lquote How\par
+                       much can I borrow at 18% for 30 years if I\par
+                       pay $1000 per month?\rquote \rquote \par
+ \par
+\par
+\cf0\cf1\fs32\b Time and date functions\cf0\fs24\b0 \par
+ \par
+     @now             \tab Return the time encoded in seconds since 1970.\par
+     @dts(e1,e2,e3)    \tab Return e1/e2/e3 encoded in seconds since 1970.\par
+                       \tab \tab Either m/d/y or y/m/d may be used (year must\par
+                       \tab \tab include the century), although y/m/d is preferred.\par
+     @tts(h,m,s)       \tab Return h:m:s encoded in seconds since midnight.\par
+ \par
+     All of the following take an argument expressed in seconds:\par
+ \par
+     @date(e)          \tab Convert the time in seconds to a date\par
+                       \tab \tab string 24 characters long in the following\par
+                       \tab \tab form: \lquote \lquote Sun Sep 16 01:03:52 1973\rquote \rquote .  Note\par
+                      \tab \tab that you can extract pieces of this fixed format\par
+                       \tab \tab string with @substr.\par
+     @year(e)          \tab Return the year.  Valid years begin with 1970.\par
+     @month(e)         \tab Return the month: 1 (Jan) to 12 (Dec).\par
+     @day(e)           \tab Return the day of the month: 1 to 31.\par
+     @hour(e)          \tab Return the number of hours since midnight: 0 to 23.\par
+     @minute(e)        \tab Return the number of minutes since the\par
+                      \tab \tab last full hour: 0 to 59.\par
+     @second(e)        \tab Return the number of seconds since the\par
+                       \tab \tab last full minute: 0 to 59.\par
+\par
+\par
+\par
+\par
+}

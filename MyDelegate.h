@@ -22,15 +22,14 @@
 
 @interface MyDelegate : NSObject <NSApplicationDelegate>
 {
- // An NSImage for the Icon
- NSString *currentLocation;
  SheetController *sheetController;
 }
 
 - (IBAction) showSheet: (id) sender;
-- (IBAction) saveSheet: (id)sender;
-- (IBAction) closeSheet: (id)sender;
+- (IBAction) saveSheetAndClose: (id)sender;
 - (IBAction) newSheet: (id) sender;
+- (void) oneKeySim: (NSString *) key;
 - (IBAction) showBuiltInHelp: (id) sender;
+- (IBAction) printSheet: (id) sender;
 
 @end

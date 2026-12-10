@@ -6,9 +6,9 @@
           <menuItem title="Sheets">
             <menu title="Sheets" type="apple">
           		<menuItem title="Open..." keyEquivalent="" action="showSheet:" />
-          		<menuItem title="Save..." keyEquivalent="" action="saveSheet:" />
-          		<menuItem title="Close..." keyEquivalent="" action="closeSheet:" />
-          		 <menuItem title="Built-in Help" keyEquivalent="h" action="showBuiltInHelp:" />
+          		<menuItem title="Save and Close" keyEquivalent="" 
+          		 action="saveSheetAndClose:" />
+          		<menuItem title="Built-in Help" keyEquivalent="h" action="showBuiltInHelp:" />
           	</menu>	
           <menuItem title="Quit" keyEquivalent="q" action="terminate:" />
         </menu>

@@ -1,7 +1,7 @@
 {
     ApplicationDescription = "Frontend for sc SpreadSheet";
     ApplicationName = Spread;
-    ApplicationRelease = "0.1";
+    ApplicationRelease = "0.2";
     Authors = (
 	"Patrick CARDONA"
     );
@@ -13,7 +13,7 @@
     NSMainNibFile = ;
     NSPrincipalClass = NSApplication;
     NSRole = Application;
-    
+	 GSHelpContentsFile = "QuickRef.rtf";
     NSTypes = (
 	 {
      NSHumanReadableName = "Spreadsheet";

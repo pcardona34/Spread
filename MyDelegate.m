@@ -54,7 +54,7 @@
   [sheetController openSheet: nil];
 }
 
-- (void) keySim: (NSString *) key
+- (void) oneKeySim: (NSString *) key
 {
 	NSLog(@"We simulate a Key: %@", key);
 	                         
@@ -66,14 +66,11 @@
 	    [sendKey launch];
 }
 
-- (IBAction) closeSheet: (id)sender
+- (IBAction) saveSheetAndClose: (id) sender
 { 
-	[self keySim: @"q"];
-}
-
-- (IBAction) saveSheet: (id) sender
-{ 
-	[self keySim: @"P"];
+	[self oneKeySim: @"Z"];
+	[NSThread sleepForTimeInterval: 0.5];
+	[self oneKeySim: @"Z"];
 }
 
 - (IBAction) newSheet: (id) sender
@@ -84,9 +81,43 @@
 - (IBAction) showBuiltInHelp: (id) sender 
 {
 	NSLog(@"showBuiltInHelp is called...");
-	[self keySim: @"0x003f"];
+	[self oneKeySim: @"0x003f"];
 }
 
+- (IBAction) printSheet: (id) sender
+{
+	// We save changes first
+	[self oneKeySim: @"P"];
+	[NSThread sleepForTimeInterval: 0.5];
+	[self oneKeySim: @"Return"];
+	[NSThread sleepForTimeInterval: 0.2];
+	
+	//We try to create printable file
+	[self oneKeySim: @"W"];
+	[NSThread sleepForTimeInterval: 0.5];
+	[self oneKeySim: @"Return"];
+	[NSThread sleepForTimeInterval: 2.5];
+	
+	/* Default user Documents folder */
+   NSString *userName =  NSUserName();
+   NSString *homeDir = NSHomeDirectoryForUser(userName);
+   NSString *docDir = [homeDir stringByAppendingString: @"/Documents"];
+	
+	NSOpenPanel *openPanel = [[[NSOpenPanel alloc] init] autorelease];
+	[openPanel setDirectory: docDir];
+	[openPanel setRequiredFileType: @"asc"];
+	[openPanel runModal];
+	NSString *printableSheetPath = [openPanel filename];
+	if (printableSheetPath != nil) {
+		NSLog(@"We got it: %@", printableSheetPath);
+		NSTask *printTask = [[[NSTask alloc] init] autorelease];
+		[printTask setLaunchPath: @"/usr/local/bin/spread_print.sh"];
+		[printTask setArguments: [NSArray arrayWithObjects:
+		                                   printableSheetPath,
+		                                   nil]];
+		[printTask launch];
+		}
+}
 
 /* ************************************************************************* */
 /*
@@ -97,7 +128,7 @@
 
 - (void) applicationDidFinishLaunching:(NSNotification *)notification 
 {
-  // Uncomment to debug
+ // Uncomment to debug
  // NSLog(@"Application did finish launching");
  
 }

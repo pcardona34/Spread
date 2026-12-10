@@ -2,11 +2,10 @@
 
 "Info Panel..." = "Info Panel...";
 "Help..." = "Help...";
-"Info" = "Info";
+"Info..." = "Info...";
 "Sheets" = "Sheets";
-"New..." = "New...";
 "Open..." = "Open...";
-"Save" = "Save";
-"Close" = "Close";
+"Save and Close" = "Save and Close";
+"Print..." = "Print...";
 "Built-in Help"  = "Built-in Help";
 "Quit" = "Quit";

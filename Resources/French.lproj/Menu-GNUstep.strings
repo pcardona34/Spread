@@ -2,10 +2,11 @@
 
 "Info Panel..." = "À propos...";
 "Help..." = "Aide...";
-"Info..." = "Informations...";
+"Info" = "Informations";
 "Sheets" = "Feuilles";
+"New..." = "Nouvelle";
 "Open..." = "Ouvrir...";
-"Save" = "Enregistrer";
-"Close" = "Fermer";
+"Save and Close" = "Enregistrer et fermer";
+"Print..." = "Imprimer...";
 "Built-in Help"  = "Aide intégrée";
 "Quit" = "Quitter";

@@ -2,7 +2,11 @@
 set -e
 
 key=${1:?Usage: $0 'KEY'}
+other=${2}
 echo "Key is: ${key}";
+if [ -n "${other}" ];then
+	echo "Other key is: ${other}"
+fi
 
 outer=$(xdotool search --name '^Spread Sheet$' | head -n 1)
 
@@ -27,6 +31,10 @@ xdotool windowactivate --sync "$outer"
 xdotool windowfocus --sync "$xterm"
 xdotool getwindowfocus getwindowname
 xdotool key --clearmodifiers "$key"
+if [ -n "${other}" ];then
+	sleep 0.2
+	xdotool key --clearmodifiers "$other"
+fi
 
 if [ "$key" != "q" ];then
 	sleep 0.2  # Give the embedded app time to process the key

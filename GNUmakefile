@@ -3,7 +3,7 @@ include $(GNUSTEP_MAKEFILES)/common.make
 #
 # Application
 #
-VERSION = 0.4
+VERSION = 0.2
 PACKAGE_NAME = Spread
 APP_NAME = Spread
 Spread_APPLICATION_ICON = Spread.tiff 
@@ -16,7 +16,9 @@ Resources/Spread.tiff \
 Resources/FileIcon_Sheet.tiff \
 Resources/Menu-GNUstep.gsmarkup \
 Resources/Menu-OSX.gsmarkup \
-Resources/TargetWindow.gsmarkup
+Resources/TargetWindow.gsmarkup \
+Resources/English.lproj \
+Resources/French.lproj
 
 #
 # Header files
@@ -41,11 +43,7 @@ Main.m
 #
 # Localization
 #
-Spread_LANGUAGES = English French
-Spread_LOCALIZED_RESOURCE_FILES = \
-InfoPlist.strings \
-Menu-GNUstep.strings \
-Menu-OSX.strings
+Spread_LANGUAGES = Resources/English Resources/French
 
 #
 #  Lib Renaissance

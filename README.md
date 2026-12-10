@@ -32,5 +32,12 @@ Spread needs:
 
 ## Kown issues
 
-- To close the current sheet, you have to clic into the window view (not its title bar) and then use menu  `Sheets/Close`. Alternate method is to use key `q` in the same context.
-- To close the current sheet, you have to clic into the window view (not its title bar) and then use menu  `Sheets/Save`. Alternate method is to use key `P` in the same context.
+- To save and close the current sheet, you have to clic into the window view (not its title bar) and then use menu  `Sheets/Save and Close`. Alternate method is to use keys `ZZ` in the same context.
+
+## Changes
+
+### Version 0.2
+
+- Added `print` menu.
+- Added `Save and Close` menu to replace previous `Save` and `Close`. 
+- Added *QuickRef*  available from menu `Info/Help...`: English and French localizations.
