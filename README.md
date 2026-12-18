@@ -16,11 +16,13 @@ It handles sheets with the `.sc` extension.
 
 Spread needs:
 
-- Xorg because we use Xembed;
-- A complete GNUstep System;
-- Renaissance framework;
-- sc (the Unix CLI spreadsheet): we build it from a recent repo:  
+- *xserver-xorg*: Xorg because we use Xembed;
+- *xdotool* to simulate key press;
+- A complete *GNUstep System*;
+- *Renaissance* framework;
+- *sc* (the Unix CLI spreadsheet): we build it from a recent repo:  
   <https://github.com/n-t-roff/sc.git>
+- *enscript* and *ghostscript* to process asc listing and printing.
 
 ## How to install
 
